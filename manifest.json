@@ -1,0 +1,16 @@
+{
+  "name": "가족 고스톱",
+  "short_name": "고스톱",
+  "description": "어머니·재욱·미선이 각자 폰으로 함께 치는 가족 화투 (뮤징 제작판)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2f1e",
+  "theme_color": "#123f2a",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
